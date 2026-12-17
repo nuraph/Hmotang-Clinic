@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ยืนยันการจอง | Hmotang Clinic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Thai:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/data.js" defer></script>
+  <script src="js/booking.js" defer></script>
+  <script src="js/confirm.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">ข้ามไปยังเนื้อหา</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Hmotang Clinic</a>
+      <nav class="nav-menu" id="nav-menu" aria-label="เมนูหลัก">
+        <a href="index.html">หน้าแรก</a>
+        <a href="services.html">บริการ</a>
+        <a href="index.html#hours">เวลาทำการ</a>
+        <a href="index.html#contact">ติดต่อเรา</a>
+      </nav>
+      <a class="button header-cta" href="services.html">จองคิว</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">เมนู</button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container page">
+      <ol class="steps" aria-label="ขั้นตอนการจอง">
+        <li class="is-done">เลือกบริการ</li>
+        <li class="is-done">เลือกวันเวลา</li>
+        <li aria-current="step">ยืนยัน</li>
+      </ol>
+
+      <div id="booking-view" hidden>
+        <h1>ยืนยันการจอง</h1>
+        <p class="page-intro">กรอกข้อมูลติดต่อ และตรวจสรุปการจองก่อนยืนยัน</p>
+
+        <form class="booking-layout" id="booking-form" novalidate>
+          <div class="form-fields">
+            <div class="field">
+              <label for="ownerName">ชื่อของคุณ</label>
+              <input id="ownerName" name="ownerName" type="text" autocomplete="name" maxlength="100" required aria-describedby="ownerName-error">
+              <p class="field-error" id="ownerName-error"></p>
+            </div>
+            <div class="field">
+              <label for="phone">เบอร์โทร</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel-national" maxlength="20" required aria-describedby="phone-error">
+              <p class="field-error" id="phone-error"></p>
+            </div>
+            <div class="field">
+              <label for="petName">ชื่อสัตว์เลี้ยง</label>
+              <input id="petName" name="petName" type="text" autocomplete="off" maxlength="100" required aria-describedby="petName-error">
+              <p class="field-error" id="petName-error"></p>
+            </div>
+            <div class="field">
+              <label for="petType">ชนิดสัตว์</label>
+              <select id="petType" name="petType" required aria-describedby="petType-error">
+                <option value="">เลือกชนิดสัตว์</option>
+              </select>
+              <p class="field-error" id="petType-error"></p>
+            </div>
+            <div class="field field-wide">
+              <label for="note">อาการหรือหมายเหตุ (ไม่บังคับ)</label>
+              <textarea id="note" name="note" rows="4" maxlength="500"></textarea>
+            </div>
+          </div>
+
+          <aside class="summary" aria-labelledby="summary-title">
+            <h2 id="summary-title">สรุปการจอง</h2>
+            <dl class="summary-list" id="summary-list"></dl>
+            <p class="summary-links">
+              <a href="services.html">เปลี่ยนบริการ</a>
+              <a href="schedule.html">เปลี่ยนวันเวลา</a>
+            </p>
+            <button class="button button-block" type="submit">ยืนยันการจอง</button>
+            <p class="field-error" id="form-error" role="alert"></p>
+          </aside>
+        </form>
+      </div>
+
+      <section class="success" id="success-view" aria-labelledby="success-title" hidden>
+        <h1 id="success-title" tabindex="-1">จองคิวเรียบร้อยแล้ว</h1>
+        <div class="summary">
+          <p>รหัสคิวของคุณ</p>
+          <p class="booking-id" id="booking-id"></p>
+          <p>บันทึกหน้าจอหรือจดรหัสนี้ไว้ แล้วแจ้งเจ้าหน้าที่เมื่อมาถึง</p>
+          <dl class="summary-list" id="success-list"></dl>
+        </div>
+        <p class="success-actions">
+          <a class="button" href="index.html">กลับหน้าแรก</a>
+          <a href="services.html">จองคิวเพิ่ม</a>
+        </p>
+      </section>
+
+      <p class="prototype-note">เว็บนี้เป็นต้นแบบ ข้อมูลการจองเก็บไว้ในเบราว์เซอร์เครื่องนี้เท่านั้น และยังไม่ถูกส่งไปที่คลินิก</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>Hmotang Clinic</strong></p>
+      <p>เปิด <span data-clinic="hours"></span> <span data-clinic="closed"></span></p>
+      <p>โทร <a data-clinic="phone"></a></p>
+    </div>
+  </footer>
+</body>
+</html>
