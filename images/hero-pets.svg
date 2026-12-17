@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360">
+  <ellipse cx="240" cy="328" rx="200" ry="18" fill="#99e6da"/>
+
+  <!-- สุนัข -->
+  <path d="M112 326c-8-90 14-146 70-146s78 56 70 146z" fill="#f2c48d"/>
+  <path d="M150 326c-4-58 8-92 32-92s36 34 32 92z" fill="#fff4e3"/>
+  <rect x="106" y="62" width="152" height="136" rx="62" fill="#f2c48d"/>
+  <path d="M122 78c-34-8-52 22-48 62 2 24 18 34 30 22 14-14 16-50 18-84z" fill="#a8693a"/>
+  <path d="M242 78c34-8 52 22 48 62-2 24-18 34-30 22-14-14-16-50-18-84z" fill="#a8693a"/>
+  <ellipse cx="182" cy="160" rx="38" ry="30" fill="#fff4e3"/>
+  <circle cx="150" cy="124" r="8" fill="#1f2937"/>
+  <circle cx="214" cy="124" r="8" fill="#1f2937"/>
+  <ellipse cx="182" cy="146" rx="13" ry="9" fill="#1f2937"/>
+  <path d="M182 155v8M164 162c4 10 14 10 18 1 4 9 14 9 18-1" fill="none" stroke="#1f2937" stroke-width="4" stroke-linecap="round"/>
+  <path d="M130 196c30 16 74 16 104 0l3 16c-34 16-76 16-110 0z" fill="#0f766e"/>
+  <circle cx="182" cy="220" r="11" fill="#f59e0b"/>
+
+  <!-- แมว -->
+  <path d="M388 318c46 4 60-34 42-62" fill="none" stroke="#5b6b79" stroke-width="18" stroke-linecap="round"/>
+  <path d="M276 326c-6-70 14-112 58-112s64 42 58 112z" fill="#5b6b79"/>
+  <path d="M308 326c-2-42 8-66 26-66s28 24 26 66z" fill="#eef3f5"/>
+  <path d="M276 168l4-56 38 28zM392 168l-4-56-38 28z" fill="#5b6b79"/>
+  <path d="M286 146l2-20 16 12zM382 146l-2-20-16 12z" fill="#f4b6a8"/>
+  <rect x="272" y="130" width="124" height="100" rx="48" fill="#5b6b79"/>
+  <ellipse cx="334" cy="200" rx="26" ry="19" fill="#eef3f5"/>
+  <circle cx="308" cy="176" r="8" fill="#fef3c7"/>
+  <circle cx="360" cy="176" r="8" fill="#fef3c7"/>
+  <circle cx="308" cy="176" r="4" fill="#1f2937"/>
+  <circle cx="360" cy="176" r="4" fill="#1f2937"/>
+  <path d="M327 190h14l-7 8z" fill="#f4b6a8"/>
+  <path d="M334 198v3M322 203c3 7 10 6 12-1 2 7 9 8 12 1" fill="none" stroke="#1f2937" stroke-width="3" stroke-linecap="round"/>
+  <path d="M294 228c24 12 56 12 80 0l2 13c-26 12-58 12-84 0z" fill="#f59e0b"/>
+</svg>
