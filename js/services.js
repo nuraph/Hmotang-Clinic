@@ -27,6 +27,7 @@ SERVICES.forEach((service) => {
   serviceList.append(createServiceOption(service, service === savedService));
 });
 showSelection(savedService);
+reloadWhenRestored();
 
 serviceList.addEventListener('change', (event) => {
   const service = findService(event.target.value);
