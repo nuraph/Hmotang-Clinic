@@ -13,7 +13,7 @@
 ## ลิงก์โครงงาน
 
 - **Figma:** [วางลิงก์ Figma ที่นี่]
-- **Vercel:** [วางลิงก์ Vercel ที่นี่]
+- **Vercel:** [https://hmotang-clinic-patfam.vercel.app]
 
 ## ขั้นตอนการใช้งาน
 
